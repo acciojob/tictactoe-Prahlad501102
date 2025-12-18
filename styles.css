@@ -1,1 +1,47 @@
-/*  your css code here. If applicable */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.container {
+  margin-top: 30px;
+}
+
+h1 {
+  font-family: cursive;
+}
+
+input {
+  padding: 6px;
+  margin: 5px;
+}
+
+button {
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  gap: 4px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.cell {
+  height: 90px;
+  width: 90px;
+  background: pink;
+  border: 1px solid black;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.winner {
+  background: purple;
+  color: black;
+}
